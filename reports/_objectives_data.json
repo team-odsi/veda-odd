@@ -1509,6 +1509,10 @@
           "kafitzgerald"
         ],
         [
+          "Max Jones",
+          "maxrjones"
+        ],
+        [
           "Henry Rodman",
           "hrodmn"
         ]
@@ -1551,8 +1555,8 @@
     {
       "issue_number": 488,
       "title": "\ud83d\uddfa\ufe0f ODD PI 27.1 Objective 4: HLS Custom NDVI color mapping",
-      "state": "open",
-      "state_reason": null,
+      "state": "closed",
+      "state_reason": "completed",
       "contributors": [
         [
           "Katelyn FitzGerald",
