@@ -14,7 +14,7 @@ This page tracks quarterly objectives for the VEDA/EODC ODD team and the open-so
 |---|-----------|--------------|-------|
 | [#485](https://github.com/team-odsi/veda-odd/issues/485) | CODA Trade Study Engagement | sharkinsspatial, maxrjones | cloud-optimized-data-access, hdf4-examples, virtual-stores-feasibility-report, dmrpp_parser_presentation, SWOT_L2_LR_SSH_Expert-virtuilizarr, dmrpp_parser_presentation	2, hls-virtualizarr-data-pipelines, atl06_geoparquet_partitioning |
 | [#486](https://github.com/team-odsi/veda-odd/issues/486) | Virtualization Pipeline Handoff Process (TEMPO) | maxrjones | tempo-virtual-zarr-pipeline |
-| [#487](https://github.com/team-odsi/veda-odd/issues/487) | Library [TiTiler-*, VirtualiZarr and Zarr] Maintenance | ceholden, jsignell, chuckwondo, kafitzgerald, hrodmn | virtualizarr, zarr-python, titiler, titiler-cmr, virtualizarr-data-pipelines, rio-tiler, numcodecs, titiler-multidim |
+| [#487](https://github.com/team-odsi/veda-odd/issues/487) | Library [TiTiler-*, VirtualiZarr and Zarr] Maintenance | ceholden, jsignell, chuckwondo, kafitzgerald, maxrjones, hrodmn | virtualizarr, zarr-python, titiler, titiler-cmr, virtualizarr-data-pipelines, rio-tiler, numcodecs, titiler-multidim |
 | [#488](https://github.com/team-odsi/veda-odd/issues/488) | HLS Custom NDVI color mapping | kafitzgerald | - |
 | [#489](https://github.com/team-odsi/veda-odd/issues/489) | Community activities (AGU, ESIP, Pangeo, GeoZarr) | chuckwondo, kafitzgerald, maxrjones | geozarr-spec, geozarr-examples, geozarr-toolkit, geozarr-site |
 | [#490](https://github.com/team-odsi/veda-odd/issues/490) | TiTiler-Multidim area-based time series endpoint | jsignell | - |
@@ -155,6 +155,6 @@ Objectives data lives in [`reports/_objectives_data.json`](https://github.com/te
 To regenerate this page:
 
 ```bash
-uvx --from "dse-oss-reports @ git+https://github.com/team-odsi/dse-oss-reports.git" \
+uvx --from "dse-oss-reports @ git+https://github.com/NASA-IMPACT/dse-oss-reports.git" \
   dse-oss-reports --config team.toml generate-docs
 ```
